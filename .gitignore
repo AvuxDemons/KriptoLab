@@ -1,0 +1,80 @@
+# =========================
+# Python / Backend
+# =========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE
+.idea/
+*.swp
+*.swo
+.vscode/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Storage / Uploads
+backend/storage/
+
+# =========================
+# Node.js / Frontend
+# =========================
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build output
+frontend/dist/
+
+# Lock files (optional - uncomment if you want to exclude)
+# package-lock.json
+# bun.lock
+
+# Cache
+.cache/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.tmp
+*.temp
